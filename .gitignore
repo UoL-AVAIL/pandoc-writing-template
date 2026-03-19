@@ -1,0 +1,16 @@
+build/
+
+# Uncomment to exclude the Word style template from version control
+# reference.docx
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+.idea/
+.vscode/settings.json

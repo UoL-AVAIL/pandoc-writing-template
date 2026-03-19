@@ -1,0 +1,8 @@
+* text=auto
+
+# Keep shell scripts Unix-compatible for WSL/Linux execution.
+*.sh text eol=lf
+
+# Keep markdown and bibliography line endings stable across editors/platforms.
+*.md text eol=lf
+*.bib text eol=lf
